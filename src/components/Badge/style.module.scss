@@ -19,48 +19,45 @@
 
 .base {
   background-color: styles.$base-x3s;
-  color: styles.$base-xl;
+  color: styles.$base-lg;
 }
 
 .info {
   background-color: styles.$info-x3s;
-  color: styles.$info-lg;
+  color: styles.$info-md;
 }
 
 .success {
   background-color: styles.$success-x3s;
-  color: styles.$success-xl;
+  color: styles.$success-md;
 }
 
 .critic {
   background-color: styles.$critic-x3s;
-  color: styles.$critic-xl;
+  color: styles.$critic-md;
 }
 
 .warning {
   background-color: styles.$warning-x3s;
-  color: styles.$warning-x2l;
+  color: styles.$warning-md;
 }
 
 // SIZES
 .lg {
   padding: styles.$space-x3s styles.$space-sm;
-  font-size: styles.$space-md;
-  line-height: 1.25;
+  font-size: styles.$space-lg;
   gap: styles.$space-x3s;
 }
 
 .md {
   padding: styles.$space-x4s styles.$space-xs;
-  font-size: styles.$space-sm;
-  line-height: 1.25;
+  font-size: styles.$space-lg;
   gap: styles.$space-x4s;
 }
 
 .sm {
   padding: 0 styles.$space-x2s;
-  font-size: styles.$space-sm;
-  line-height: 1.25;
+  font-size: styles.$space-md;
   gap: styles.$space-x4s;
 }
 
@@ -76,7 +73,6 @@
   flex: none;
   align-items: center;
   justify-content: center;
-  line-height: 1;
   inline-size: 1em;
   block-size: 1em;
 }

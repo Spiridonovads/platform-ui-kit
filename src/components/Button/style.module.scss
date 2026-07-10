@@ -1,0 +1,118 @@
+@use "../../index" as styles;
+
+.button {
+  border-radius: styles.$space-x3s;
+  font-size: styles.$space-lg;
+  cursor: pointer;
+  box-sizing: border-box;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  max-inline-size: 100%;
+  font-family: inherit;
+  text-align: center;
+  border: none;
+}
+
+//TYPES
+.default {
+  background-color: styles.$base-x4s;
+  color: styles.$base-x4l;
+  border: 1px solid styles.$base-sm;
+}
+
+.primary {
+  background-color: styles.$primary-md;
+  color: styles.$base-x4s;
+}
+
+.tertiary {
+  background-color: styles.$base-x4s;
+  color: styles.$primary-md;
+}
+
+.critic {
+  background-color: styles.$critic-md;
+  color: styles.$base-x4s;
+}
+
+//SIZES
+.xs {
+  padding: styles.$space-x4s styles.$space-sm;
+  gap: styles.$space-x3s;
+}
+
+.sm {
+  padding: styles.$space-x2s styles.$space-md;
+  gap: styles.$space-x2s;
+}
+
+.md {
+  padding: styles.$space-sm styles.$space-lg;
+  gap: styles.$space-xs;
+}
+
+//FOCUS
+.default:focus {
+  box-shadow:
+    0 0 0 2px styles.$info-x2s,
+    0 1px 1px 0 styles.$info-lg;
+}
+
+.primary:focus {
+  box-shadow:
+    0 0 0 2px styles.$info-x2s,
+    0 1px 1px 0 styles.$info-lg;
+}
+
+.tertiary:focus {
+  box-shadow:
+    0 0 0 2px styles.$info-x2s,
+    0 1px 1px 0 styles.$info-lg;
+}
+
+.critic:focus {
+  box-shadow:
+    0 0 0 2px styles.$info-x2s,
+    0 1px 1px 0 styles.$info-lg;
+}
+
+//HOVERED
+.default:hover {
+  background-color: styles.$base-x3s;
+  border-color: styles.$base-sm;
+}
+.primary:hover {
+  background-color: styles.$primary-lg;
+}
+.tertiary:hover {
+  background-color: styles.$primary-x2s;
+}
+.critic:hover {
+  background-color: styles.$critic-lg;
+}
+
+//ACTIVE
+.default:active {
+  background-color: styles.$base-x2s;
+  border-color: styles.$base-md;
+}
+.primary:active {
+  background-color: styles.$primary-xl;
+}
+.tertiary:active {
+  background-color: styles.$primary-xs;
+}
+.critic:active {
+  background-color: styles.$critic-xl;
+}
+
+//DISABLED
+.default:disabled,
+.primary:disabled,
+.tertiary:disabled,
+.critic:disabled {
+  background-color: styles.$base-x2s;
+  color: styles.$base-lg;
+  border: none;
+}
