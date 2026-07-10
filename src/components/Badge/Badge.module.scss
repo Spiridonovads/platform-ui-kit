@@ -1,0 +1,82 @@
+@use "../../index" as styles;
+
+.badge {
+  box-sizing: border-box;
+  display: inline-flex;
+  justify-content: center;
+  align-items: center;
+  max-inline-size: 100%;
+  border-radius: styles.$space-x4l;
+  font-family: inherit;
+  text-align: center;
+}
+
+// BACKGROUND COLORS
+.primary {
+  background-color: styles.$primary-x3s;
+  color: styles.$primary-lg;
+}
+
+.base {
+  background-color: styles.$base-x3s;
+  color: styles.$base-xl;
+}
+
+.info {
+  background-color: styles.$info-x3s;
+  color: styles.$info-lg;
+}
+
+.success {
+  background-color: styles.$success-x3s;
+  color: styles.$success-xl;
+}
+
+.critic {
+  background-color: styles.$critic-x3s;
+  color: styles.$critic-xl;
+}
+
+.warning {
+  background-color: styles.$warning-x3s;
+  color: styles.$warning-x2l;
+}
+
+// SIZES
+.lg {
+  padding: styles.$space-x3s styles.$space-sm;
+  font-size: styles.$space-md;
+  line-height: 1.25;
+  gap: styles.$space-x3s;
+}
+
+.md {
+  padding: styles.$space-x4s styles.$space-xs;
+  font-size: styles.$space-sm;
+  line-height: 1.25;
+  gap: styles.$space-x4s;
+}
+
+.sm {
+  padding: 0 styles.$space-x2s;
+  font-size: styles.$space-sm;
+  line-height: 1.25;
+  gap: styles.$space-x4s;
+}
+
+.content {
+  min-inline-size: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.icon {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  line-height: 1;
+  inline-size: 1em;
+  block-size: 1em;
+}
